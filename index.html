@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Automated Lead Capture | Time Saved Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Automated Lead Capture</h1>
+            <p>Webflow → Google Sheets → Slack → Email | <strong>Ušteda vremena: 3.3 sata mjesečno</strong></p>
+        </header>
+
+        <!-- Kratak case study – bez suvišnih slika -->
+        <section class="case-study">
+            <h2>Problem</h2>
+            <p>Ručno praćenje kontakt formi dovodi do propuštenih upita, sporog odgovora (često 24h+) i nikakve evidencije.</p>
+
+            <h2>Rješenje</h2>
+            <p>Automatski lanac u <strong>Make.com</strong>: Webflow forma → webhook → parsiranje teksta → Google Sheets → Slack alert → auto-reply email. Lead se obrađuje za <strong>&lt;10 sekundi</strong>.</p>
+
+            <h2>Tehnologije</h2>
+            <p>Webflow, Make.com, Google Sheets, Slack, SMTP email.</p>
+
+            <h2>Rezultati (realni za malu firmu)</h2>
+            <ul>
+                <li>⏱️ Vrijeme odgovora: sa 24h na <strong>10 sekundi</strong></li>
+                <li>📈 Evidentiranje: 100% leadova u Google Sheets (prije 0)</li>
+                <li>💰 Ušteda: ~50 min sedmično → <strong>3.3 sata mjesečno</strong></li>
+            </ul>
+        </section>
+
+        <!-- Dashboard: prije/poslije -->
+        <section class="dashboard">
+            <h2>⏳ Koliko vremena štedi automatizacija?</h2>
+            <div class="chart-container">
+                <canvas id="timeChart" width="400" height="300"></canvas>
+            </div>
+            <div class="stats">
+                <div class="card">
+                    <h3>🔴 Prije (ručno)</h3>
+                    <p>5 min po leadu<br>~50 min sedmično</p>
+                </div>
+                <div class="card">
+                    <h3>🟢 Poslije (automatizirano)</h3>
+                    <p>&lt;10 sekundi po leadu<br>~1.5 min sedmično (samo pregled)</p>
+                </div>
+                <div class="card highlight">
+                    <h3>📉 Ušteda</h3>
+                    <p><strong>3.3 sata/mjesečno</strong><br>+ instant odgovor</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Case study i dashboard napravljeni za potrebe prikaza automatizacije. <br> 
+            <a href="https://github.com/tvojeime/moj-case-study" target="_blank">Pogledaj kod na GitHubu</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
